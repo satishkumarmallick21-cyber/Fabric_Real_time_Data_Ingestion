@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Eventhouse",
+    "displayName": "RTI_Ecommerce_Eventhouse",
+    "description": "RTI_Ecommerce_Eventhouse"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4a11dee5-24d4-91bf-412f-03c8fcbaa26e"
+  }
+}

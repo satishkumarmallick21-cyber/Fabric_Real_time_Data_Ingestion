@@ -1,0 +1,221 @@
+{
+  "schema_version": 77,
+  "tiles": [
+    {
+      "id": "6ed9a211-ab8d-4a55-9ff2-d8f80134eddb",
+      "title": "tile 1",
+      "hideTitle": true,
+      "visualType": "card",
+      "pageId": "0fc5fd55-5b2a-40b4-9077-cb43f591789c",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "width": 3,
+        "height": 3
+      },
+      "queryRef": {
+        "kind": "query",
+        "queryId": "c840839b-1a76-408a-aa5b-55cc2267704b"
+      },
+      "visualOptions": {
+        "multiStat__textSize": "auto",
+        "multiStat__valueColumn": null,
+        "colorRulesDisabled": false,
+        "colorRules": []
+      }
+    },
+    {
+      "id": "7b2f9b45-ad22-4f9b-a7a5-f6abe9edaba4",
+      "title": "Untitled",
+      "visualType": "line",
+      "pageId": "0fc5fd55-5b2a-40b4-9077-cb43f591789c",
+      "layout": {
+        "x": 0,
+        "y": 3,
+        "width": 9,
+        "height": 7
+      },
+      "queryRef": {
+        "kind": "query",
+        "queryId": "bcb07bb2-df35-4588-95db-118d83b79729"
+      },
+      "visualOptions": {
+        "multipleYAxes": {
+          "base": {
+            "id": "-1",
+            "label": "",
+            "columns": [],
+            "yAxisMaximumValue": null,
+            "yAxisMinimumValue": null,
+            "yAxisScale": "linear",
+            "horizontalLines": []
+          },
+          "additional": [],
+          "showMultiplePanels": false
+        },
+        "seriesColors": {
+          "Orders": "color--(11)"
+        },
+        "hideLegend": false,
+        "legendLocation": "bottom",
+        "xColumnTitle": "",
+        "xColumn": null,
+        "yColumns": null,
+        "seriesColumns": null,
+        "xAxisScale": "linear",
+        "verticalLine": "",
+        "crossFilter": [],
+        "crossFilterDisabled": false,
+        "drillthroughDisabled": false,
+        "forceAxisTicks": false,
+        "drillthrough": [],
+        "dataPointsTooltip": {
+          "all": true,
+          "limit": 5
+        }
+      }
+    },
+    {
+      "id": "5ebbd69b-bbdd-4073-9893-e02ef542b3e8",
+      "title": "Untitled",
+      "visualType": "area",
+      "pageId": "0fc5fd55-5b2a-40b4-9077-cb43f591789c",
+      "layout": {
+        "x": 9,
+        "y": 4,
+        "width": 9,
+        "height": 7
+      },
+      "queryRef": {
+        "kind": "query",
+        "queryId": "e9fb8bec-4920-4d15-b2fd-891491947166"
+      },
+      "visualOptions": {
+        "multipleYAxes": {
+          "base": {
+            "id": "-1",
+            "label": "",
+            "columns": [],
+            "yAxisMaximumValue": null,
+            "yAxisMinimumValue": null,
+            "yAxisScale": "linear",
+            "horizontalLines": []
+          },
+          "additional": [],
+          "showMultiplePanels": false
+        },
+        "seriesColors": {},
+        "hideLegend": false,
+        "legendLocation": "bottom",
+        "xColumnTitle": "",
+        "xColumn": null,
+        "yColumns": null,
+        "seriesColumns": null,
+        "xAxisScale": "linear",
+        "verticalLine": "",
+        "crossFilter": [],
+        "crossFilterDisabled": false,
+        "drillthroughDisabled": false,
+        "forceAxisTicks": false,
+        "drillthrough": []
+      }
+    },
+    {
+      "id": "d8d017d2-9451-4b8c-bac5-87a3754b4e9d",
+      "title": "Untitled",
+      "visualType": "card",
+      "pageId": "0fc5fd55-5b2a-40b4-9077-cb43f591789c",
+      "layout": {
+        "x": 6,
+        "y": 0,
+        "width": 3,
+        "height": 3
+      },
+      "queryRef": {
+        "kind": "query",
+        "queryId": "da48a161-beee-41fe-883c-f215cc4afce8"
+      },
+      "visualOptions": {
+        "multiStat__textSize": "auto",
+        "multiStat__valueColumn": "AvgOrderValue",
+        "colorRulesDisabled": false,
+        "colorRules": []
+      }
+    }
+  ],
+  "baseQueries": [],
+  "parameters": [
+    {
+      "kind": "duration",
+      "id": "03bf45ac-84c4-4692-9ac0-4cc687ff081b",
+      "displayName": "Time range",
+      "description": "",
+      "beginVariableName": "_startTime",
+      "endVariableName": "_endTime",
+      "defaultValue": {
+        "kind": "dynamic",
+        "count": 1,
+        "unit": "hours"
+      },
+      "showOnPages": {
+        "kind": "all"
+      }
+    }
+  ],
+  "dataSources": [
+    {
+      "kind": "kusto-trident",
+      "clusterUri": "",
+      "name": "RTI_Ecommerce_Eventhouse",
+      "databaseArtifactId": "c6dc9f7d-c8b1-4fe8-8849-2b270d23f5b3",
+      "database": "0d23f5b3-2b27-8849-4fe8-c8b1c6dc9f7d",
+      "workspace": "00000000-0000-0000-0000-000000000000",
+      "id": "15ea31c5-39c2-45ba-b5c9-73034357bc0e"
+    }
+  ],
+  "pages": [
+    {
+      "name": "Page 1",
+      "id": "0fc5fd55-5b2a-40b4-9077-cb43f591789c"
+    }
+  ],
+  "queries": [
+    {
+      "dataSource": {
+        "kind": "inline",
+        "dataSourceId": "15ea31c5-39c2-45ba-b5c9-73034357bc0e"
+      },
+      "text": "OrderEvents\r\n| where eventType == \"OrderPlaced\"\r\n| summarize TotalOrders = count()",
+      "id": "c840839b-1a76-408a-aa5b-55cc2267704b",
+      "usedVariables": []
+    },
+    {
+      "dataSource": {
+        "kind": "inline",
+        "dataSourceId": "15ea31c5-39c2-45ba-b5c9-73034357bc0e"
+      },
+      "text": "OrderEvents\r\n| where eventType == \"OrderPlaced\"\r\n| summarize Orders=count() by bin(todatetime(eventTime),1m)\r\n| order by eventTime asc",
+      "id": "bcb07bb2-df35-4588-95db-118d83b79729",
+      "usedVariables": []
+    },
+    {
+      "dataSource": {
+        "kind": "inline",
+        "dataSourceId": "15ea31c5-39c2-45ba-b5c9-73034357bc0e"
+      },
+      "text": "OrderEvents\r\n| where eventType == \"OrderPlaced\"\r\n| summarize Revenue=sum(amount) by bin(todatetime(eventTime),1m)\r\n| order by eventTime asc",
+      "id": "e9fb8bec-4920-4d15-b2fd-891491947166",
+      "usedVariables": []
+    },
+    {
+      "dataSource": {
+        "kind": "inline",
+        "dataSourceId": "15ea31c5-39c2-45ba-b5c9-73034357bc0e"
+      },
+      "text": "OrderEvents\r\n| where eventType == \"OrderPlaced\"\r\n| summarize AvgOrderValue = avg(amount)",
+      "id": "da48a161-beee-41fe-883c-f215cc4afce8",
+      "usedVariables": []
+    }
+  ],
+  "embeddedApps": []
+}

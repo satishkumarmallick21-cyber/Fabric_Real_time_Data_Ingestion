@@ -1,0 +1,71 @@
+{
+  "sources": [
+    {
+      "id": "b0902acf-9bf6-4669-8ec8-ed651d839033",
+      "name": "NB_OrderEvents_Source",
+      "type": "CustomEndpoint",
+      "properties": {}
+    }
+  ],
+  "destinations": [
+    {
+      "id": "941775b8-cf6c-4b06-a827-3460385aaac7",
+      "name": "a94245c5-a460-46e0-a9a5-2b0ae6f971a1",
+      "type": "Eventhouse",
+      "properties": {
+        "dataIngestionMode": "DirectIngestion",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "itemId": "0d23f5b3-2b27-8849-4fe8-c8b1c6dc9f7d",
+        "tableName": "OrderEvents",
+        "connectionName": "RTI_Ecommerce_Eventstream_ysjjn5",
+        "mappingRuleName": "OrderEvents_mapping_1"
+      },
+      "inputNodes": [
+        {
+          "name": "RTI_Ecommerce_Eventstream-stream"
+        }
+      ]
+    },
+    {
+      "id": "b25f6057-1b68-46d9-8849-2d6f7f164aee",
+      "name": "Eventhouse",
+      "type": "Eventhouse",
+      "properties": {
+        "dataIngestionMode": "DirectIngestion",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "itemId": "0d23f5b3-2b27-8849-4fe8-c8b1c6dc9f7d",
+        "tableName": "OrderEvents",
+        "connectionName": "RTI_Ecommerce_Eventstream_ys88me",
+        "mappingRuleName": "OrderEvents_mapping"
+      },
+      "inputNodes": [
+        {
+          "name": "RTI_Ecommerce_Eventstream-stream"
+        }
+      ],
+      "inputSchemas": [
+        {
+          "name": "RTI_Ecommerce_Eventstream-stream",
+          "schema": {
+            "columns": []
+          }
+        }
+      ]
+    }
+  ],
+  "streams": [
+    {
+      "id": "d5966264-3937-4651-bdaf-959b301f173e",
+      "name": "RTI_Ecommerce_Eventstream-stream",
+      "type": "DefaultStream",
+      "properties": {},
+      "inputNodes": [
+        {
+          "name": "NB_OrderEvents_Source"
+        }
+      ]
+    }
+  ],
+  "operators": [],
+  "compatibilityLevel": "1.1"
+}
